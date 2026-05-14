@@ -1,0 +1,4 @@
+pdf_env/
+__pycache__/
+.env
+.vscode/

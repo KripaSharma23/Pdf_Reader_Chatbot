@@ -1,0 +1,12 @@
+#for genai framework
+langchain-huggingface
+langchain-community
+# vector database
+faiss-cpu
+# chatbot interface
+sentence-transformers
+pypdf
+streamlit
+# llm model api using groq
+langchain-groq
+langchain-text-splitters
